@@ -1,0 +1,23 @@
+{
+  "username": "sahilansari0002",
+  "name": "Sahil Ansari",
+  "accent": "#d7ff3c",
+  "roles": ["Android developer", "Flutter developer", "Cloud enthusiast"],
+  "chips": ["Akola, Maharashtra", "BCA graduate 2025", "Open to internships"],
+  "headlines": [
+    "I build Android and Flutter apps.",
+    "Google Cloud Arcade facilitator and participant.",
+    "Hackathon winner. BCA graduate. Open source contributor."
+  ],
+  "about": "Android and Flutter developer from Akola, Maharashtra. BCA graduate (Sant Gadge Baba Amravati University, 2025) with an Android App Developer internship at iBase Electrosoft LLP. I work with Java, Kotlin, Flutter, Firebase and Google Cloud, and I enjoy hackathons.",
+  "now": "going deeper into Flutter, Firebase and Google Cloud.",
+  "links": [
+    {"kind": "website", "label": "Portfolio", "handle": "sahilportfolios.netlify.app", "url": "https://sahilportfolios.netlify.app/"},
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/sahilansari0002", "url": "https://linkedin.com/in/sahilansari0002"},
+    {"kind": "instagram", "label": "Instagram", "handle": "@sahilansari0002", "url": "https://instagram.com/sahilansari0002"},
+    {"kind": "github", "label": "GitHub", "handle": "@sahilansari0002", "url": "https://github.com/sahilansari0002"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [],
+  "tools": ["flutter", "dart", "kotlin", "java", "firebase", "gcp", "js", "html", "css", "git", "figma", "androidstudio"]
+}
