@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg?v=2" width="100%" alt="Sahil Ali. Android developer / Flutter developer / Cloud enthusiast.">
+  <img src="assets/hero.svg?v=2" width="100%" alt="Sahil Ali. Full Stack Java Developer / Spring Boot / React.js.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build Android and Flutter apps. Google Cloud Arcade facilitator and participant. Hackathon winner. BCA graduate. Open source contributor. Android and Flutter developer from Akola, Maharashtra. BCA graduate (Sant Gadge Baba Amravati University, 2025) with an Android App Developer internship at iBase Electrosoft LLP. I work with Java, Kotlin, Flutter, Firebase and Google Cloud, and I enjoy hackathons. Right now: going deeper into Flutter, Firebase and Google Cloud.">
+  <img src="assets/about.svg" width="100%" alt="I build full stack Java web apps. Google Student Ambassador. Immediate joiner. Hackathon winner. Open to India, UAE and Remote. Full Stack Java Developer. BCA 2025, Sant Gadge Baba Amravati University. I build with Java, Spring Boot, React.js, PostgreSQL and REST APIs, including the HireFlow recruitment platform, SkillFirst and Pet Zone. Google Student Ambassador and hackathon winner. Immediate joiner, open to work in India, UAE and Remote. Right now: building with Spring Boot, React.js and PostgreSQL.">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: flutter, dart, kotlin, java, firebase, gcp, js, html, css, git, figma, androidstudio">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, react, javascript, postgresql, supabase, docker, git, github, html, css, flutter, firebase, gcp">
 </p>
 
 <p align="center">
