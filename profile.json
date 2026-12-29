@@ -2,15 +2,15 @@
   "username": "sahilansari0002",
   "name": "Sahil Ali",
   "accent": "#d7ff3c",
-  "roles": ["Android developer", "Flutter developer", "Cloud enthusiast"],
-  "chips": ["Akola, Maharashtra", "BCA graduate 2025", "Open to internships"],
+  "roles": ["Full Stack Java Developer", "Spring Boot", "React.js"],
+  "chips": ["Akola, Maharashtra", "BCA graduate 2025", "Immediate joiner"],
   "headlines": [
-    "I build Android and Flutter apps.",
-    "Google Cloud Arcade facilitator and participant.",
-    "Hackathon winner. BCA graduate. Open source contributor."
+    "I build full stack Java web apps.",
+    "Google Student Ambassador. Immediate joiner.",
+    "Hackathon winner. Open to India, UAE and Remote."
   ],
-  "about": "Android and Flutter developer from Akola, Maharashtra. BCA graduate (Sant Gadge Baba Amravati University, 2025) with an Android App Developer internship at iBase Electrosoft LLP. I work with Java, Kotlin, Flutter, Firebase and Google Cloud, and I enjoy hackathons.",
-  "now": "going deeper into Flutter, Firebase and Google Cloud.",
+  "about": "Full Stack Java Developer. BCA 2025, Sant Gadge Baba Amravati University. I build with Java, Spring Boot, React.js, PostgreSQL and REST APIs, including the HireFlow recruitment platform, SkillFirst and Pet Zone. Google Student Ambassador and hackathon winner. Immediate joiner, open to work in India, UAE and Remote.",
+  "now": "building with Spring Boot, React.js and PostgreSQL.",
   "links": [
     {"kind": "website", "label": "Portfolio", "handle": "sahilportfolios.netlify.app", "url": "https://sahilportfolios.netlify.app/"},
     {"kind": "linkedin", "label": "LinkedIn", "handle": "in/sahilansari0002", "url": "https://linkedin.com/in/sahilansari0002"},
@@ -19,5 +19,5 @@
   ],
   "work_subtitle": "things I built",
   "projects": [],
-  "tools": ["flutter", "dart", "kotlin", "java", "firebase", "gcp", "js", "html", "css", "git", "figma", "androidstudio"]
+  "tools": ["java", "spring", "react", "javascript", "postgresql", "supabase", "docker", "git", "github", "html", "css", "flutter", "firebase", "gcp"]
 }
