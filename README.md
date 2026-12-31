@@ -27,6 +27,15 @@ I studied computer applications at Sant Gadge Baba Amravati University. I’ve a
 
 <img src="profile/fish.svg" width="100%" alt="A fish swims through the gaps in my contribution calendar.">
 
+<details>
+<summary><strong>How the city and fish animations work</strong></summary>
+
+Each building represents one day of GitHub activity. [The city renderer](scripts/city.py) draws the skyline, while [the fish renderer](scripts/fish.py) uses the gaps in the contribution calendar as a swimming route. A [scheduled workflow](.github/workflows/profile.yml) refreshes both SVGs daily.
+
+</details>
+
+
+
 <p align="center">
   <strong>Hiring a Java developer?</strong><br><a href="https://www.linkedin.com/in/sahilansari0002/">Message me on LinkedIn ↗</a>
 </p>
